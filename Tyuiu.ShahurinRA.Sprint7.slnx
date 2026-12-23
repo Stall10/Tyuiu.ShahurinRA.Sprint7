@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Project V2/">
+    <Project Path="Tyuiu.ShahurinRA.Sprint7.Project.V2.Lib/Tyuiu.ShahurinRA.Sprint7.Project.V2.Lib.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint7.Project.V2.Test/Tyuiu.ShahurinRA.Sprint7.Project.V2.Test.csproj" />
+    <Project Path="Tyuiu.ShahurinRA.Sprint7.Project.V2/Tyuiu.ShahurinRA.Sprint7.Project.V2.csproj" />
+  </Folder>
+</Solution>
